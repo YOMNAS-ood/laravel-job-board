@@ -1,0 +1,18 @@
+<x-layout>
+    <x-slot:heading>JOBS</x-slot:heading>
+
+    <div class=" space-y-4">
+        @foreach($jobs as $job)
+        <a href="/jobs/{{$job['id'] }}" class=" block px-4 py-6 border border-gray-300 rounded-lg mb-4">
+            <div class=" w-full font-bold text-blue-600 text -sm">{{$job->employer->name }}</div>
+            <div>
+                <strong>{{ $job['title']}}:</strong> pays {{$job['salary']}} per year
+            </div>
+        </a>
+
+        @endforeach
+    </div>
+    <div>
+        {{$jobs->links()}}
+    </div>
+</x-layout>
