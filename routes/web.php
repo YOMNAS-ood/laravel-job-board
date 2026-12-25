@@ -3,6 +3,7 @@
 use App\Http\Controllers\SessionController;
 use App\Http\Controllers\JobController;
 use App\Http\Controllers\RegisterUserController;
+
 use Illuminate\Support\Facades\Route;
 use App\Models\Job;
 
